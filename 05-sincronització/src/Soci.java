@@ -13,5 +13,16 @@ public class Soci extends Thread {
         return compte;
     }
     @Override 
-    public void 
+    public void run(){
+        for (int mes = 0; mes < maxAnys; mes++) {
+            synchronized(compte){
+                if(mes%2==0){
+                    compte.setSaldo(compte.getSaldo()+aportacio);
+                }else{
+                    compte.setSaldo(compte.getSaldo());
+                }
+            }
+            
+        }
+    }
 }
