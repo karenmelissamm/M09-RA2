@@ -25,7 +25,7 @@ public class Associacio {
         }
     }
     public void mostraBalancCompte(){
-        System.out.printf("Saldo: %2f%n",Compte.getCompte().getSaldo());
+        System.out.printf("Saldo: %.2f%n",Compte.getCompte().getSaldo());
     }
     public static void main(String[] args) {
         Associacio associacio= new Associacio();

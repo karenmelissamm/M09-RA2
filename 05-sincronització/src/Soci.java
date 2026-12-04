@@ -19,10 +19,14 @@ public class Soci extends Thread {
                 if(mes%2==0){
                     compte.setSaldo(compte.getSaldo()+aportacio);
                 }else{
-                    compte.setSaldo(compte.getSaldo());
+                    compte.setSaldo(compte.getSaldo()-aportacio);
                 }
             }
-            
+            try {
+                Thread.currentThread().join(1+random.nextInt(esperaMax));
+            } catch (InterruptedException e) {
+                e.printStackTrace();
+            }
         }
     }
 }
