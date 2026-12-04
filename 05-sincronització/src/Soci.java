@@ -1,0 +1,17 @@
+import java.util.Random;
+
+public class Soci extends Thread {
+    private final Compte compte= Compte.getCompte();
+    private final float aportacio=10f;
+    private final int esperaMax=100;
+    private Random random= new Random();
+    private final int maxAnys=10;
+
+    public Soci(){}
+
+    public Compte getCompte() {
+        return compte;
+    }
+    @Override 
+    public void 
+}
